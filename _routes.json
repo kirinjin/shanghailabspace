@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "routes": [
+    {
+      "route": "/*",
+      "status": 200,
+      "headers": {
+        "Cache-Control": "public, max-age=0, must-revalidate"
+      }
+    }
+  ]
+}
